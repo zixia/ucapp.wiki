@@ -1,5 +1,5 @@
 Welcome to the ucapp wiki!
 
-Hello, I'm APP for UCHOME. 
+ucapp for uchome
 
-hahahaha
+Hello, I'm APP for UCHOME. 
