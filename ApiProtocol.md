@@ -1,12 +1,22 @@
+# SERVER API
 
-RESTFUL
+## RESTFUL
 
  * input: POST JSON String $req
  * output: JSON String $resp
 
+### 使用 GET / POST / PUT / DELETE 
+ * /ucapi/circle (GET)
+ * /ucapi/circle/user_id/self (GET)
+ * /ucapi/circle/user_id/friend (GET)
+ * /ucapi/feed (CR)
+ * /ucapi/feed/:feed_id (URD)
+ * /ucapi/like/
+ * /ucapi/reply
+ * /ucapi/message
 
-format: 
+# format: 
  * $resp['h'] - header. key/value array, for response headers information
-  * $resp['h']['r'] - error number. 0 for succ, others means error. error code is predefined in both js & php
+  * $resp['h']['ret'] - error number. 0 for succ, others means error. error code is predefined in both js & php
 
  * $resp['b'] - body. array, for response information. could be an array of [] or {}
