@@ -23,13 +23,13 @@
 
 ```javascript
 userinfo:
-[
+{
   "id":1,
   "name":"blues",
   "nick":"阿布",
   "avatar":"http://17salsa.com/center/data/avatar/000/00/00/01_real_avatar_small.jpg",
-  "sex":1, // male
-]
+  "sex":1 // male
+}
 ```
 
 
